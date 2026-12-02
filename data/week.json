@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30",
+  "updatedAt": "2026-12-03",
   "cafeterias": {
     "tsudanuma": {
       "weekStart": "2026-11-30",
@@ -847,7 +847,7 @@
       "closedSlots": {},
       "notes": {},
       "toppings": {},
-      "sourceHash": "58a97569abcb11ff56d0afc18b3b47a927b2e501261a5a7c3db5652c506ccba1"
+      "sourceHash": "c55548ac4b11f80fd4650cc305e0fb6308a4012b01337938c6e24d81374ee283"
     }
   }
 }

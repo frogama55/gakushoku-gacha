@@ -1,47 +1,40 @@
 {
-  "updatedAt": "2026-12-04",
+  "updatedAt": "2026-12-06",
   "cafeterias": {
     "tsudanuma": {
-      "weekStart": "2026-11-30",
+      "weekStart": "2026-12-07",
       "daily": {
-        "2026-11-30": [
+        "2026-12-07": [
           {
-            "name": "朝定食 ソースチキンカツ丼＆サラダ",
+            "name": "朝定食 ハンバーグ＆コロッケ",
             "price": 300,
             "cat": "朝定食",
             "main": true,
             "slot": "morning"
           },
           {
-            "name": "ヤンニョムチキン丼",
+            "name": "ザンギ定食",
             "price": 400,
             "cat": "定食・丼",
             "main": true,
             "slot": "lunch"
           },
           {
-            "name": "ヒレカツ",
+            "name": "温玉のせビビンバ丼",
             "price": 350,
             "cat": "定食・丼",
             "main": true,
             "slot": "lunch"
           },
           {
-            "name": "ハンバーグ きのこトマトソース ポテトフライ",
-            "price": 350,
-            "cat": "定食・丼",
-            "main": true,
-            "slot": "lunch"
-          },
-          {
-            "name": "ビビンバ丼",
+            "name": "ハンバーグ トマトソース",
             "price": 300,
             "cat": "定食・丼",
             "main": true,
             "slot": "lunch"
           },
           {
-            "name": "日替りサラダ（ツナとアボカド）",
+            "name": "日替りサラダ（えびとポテトサラダ）",
             "price": 150,
             "cat": "サラダ",
             "main": false,
@@ -55,21 +48,21 @@
             "slot": "lunch"
           },
           {
-            "name": "日替りラーメン（パーコー麺）",
+            "name": "日替りラーメン（とんこつパーコー）",
             "price": 400,
             "cat": "麺",
             "main": true,
             "slot": "lunch"
           },
           {
-            "name": "ラーメン（味噌）",
+            "name": "ラーメン（醤油）",
             "price": 350,
             "cat": "麺",
             "main": true,
             "slot": "lunch"
           },
           {
-            "name": "チャーシュー麺（味噌）",
+            "name": "チャーシュー麺（醤油）",
             "price": 400,
             "cat": "麺",
             "main": true,
@@ -84,7 +77,7 @@
             "corner": "軽食コーナー"
           },
           {
-            "name": "今日のパスタ（和風きのこ）",
+            "name": "今日のパスタ（赤ぺぺたま）",
             "price": 300,
             "cat": "パスタ",
             "main": true,
@@ -92,44 +85,37 @@
             "corner": "軽食コーナー"
           },
           {
-            "name": "夕定食 中華炒め丼",
+            "name": "夕定食 親子丼",
             "price": 300,
             "cat": "夕定食",
             "main": true,
             "slot": "dinner"
           }
         ],
-        "2026-12-01": [
+        "2026-12-08": [
           {
-            "name": "朝定食 豚の照焼き丼＆サラダ",
+            "name": "朝定食 とりの照焼き＆コロッケ",
             "price": 300,
             "cat": "朝定食",
             "main": true,
             "slot": "morning"
           },
           {
-            "name": "ポークチャップ エビ入りクリームコロッケ",
+            "name": "広島産カキフライ タルタルソース",
             "price": 400,
             "cat": "定食・丼",
             "main": true,
             "slot": "lunch"
           },
           {
-            "name": "唐揚 ジンジャーソース",
-            "price": 350,
+            "name": "チャーシュー玉子丼",
+            "price": 400,
             "cat": "定食・丼",
             "main": true,
             "slot": "lunch"
           },
           {
-            "name": "温玉のせやきとり丼",
-            "price": 350,
-            "cat": "定食・丼",
-            "main": true,
-            "slot": "lunch"
-          },
-          {
-            "name": "メンチカツ",
+            "name": "生姜焼き丼",
             "price": 300,
             "cat": "定食・丼",
             "main": true,
@@ -171,7 +157,7 @@
             "slot": "lunch"
           },
           {
-            "name": "今週のパスタ（チキンクリーム）",
+            "name": "今週のパスタ（チキントマト）",
             "price": 300,
             "cat": "パスタ",
             "main": true,
@@ -179,7 +165,7 @@
             "corner": "軽食コーナー"
           },
           {
-            "name": "今日のパスタ（ピリ辛ソーセージのナポリタン）",
+            "name": "今日のパスタ（イカ明太）",
             "price": 300,
             "cat": "パスタ",
             "main": true,
@@ -187,146 +173,44 @@
             "corner": "軽食コーナー"
           },
           {
-            "name": "夕定食 親子丼",
+            "name": "夕定食 ソースヒレカツ丼",
             "price": 300,
             "cat": "夕定食",
             "main": true,
             "slot": "dinner"
           }
         ],
-        "2026-12-02": [
+        "2026-12-09": [
           {
-            "name": "朝定食 ハンバーグ＆コロッケ",
+            "name": "朝定食 とり天丼 サラダ",
             "price": 300,
             "cat": "朝定食",
             "main": true,
             "slot": "morning"
           },
           {
-            "name": "チャーシュー玉子丼",
+            "name": "ソースカツ丼",
             "price": 400,
             "cat": "定食・丼",
             "main": true,
             "slot": "lunch"
           },
           {
-            "name": "唐揚おろし丼",
-            "price": 350,
-            "cat": "定食・丼",
-            "main": true,
-            "slot": "lunch"
-          },
-          {
-            "name": "デミカツ丼",
-            "price": 350,
-            "cat": "定食・丼",
-            "main": true,
-            "slot": "lunch"
-          },
-          {
-            "name": "豚肉と厚揚げの四川風",
-            "price": 300,
-            "cat": "定食・丼",
-            "main": true,
-            "slot": "lunch"
-          },
-          {
-            "name": "日替りサラダ（シーフードサラダ）",
-            "price": 150,
-            "cat": "サラダ",
-            "main": false,
-            "slot": "lunch"
-          },
-          {
-            "name": "グルメカレー（マヨたまかつ）",
-            "price": 350,
-            "cat": "カレー",
-            "main": true,
-            "slot": "lunch"
-          },
-          {
-            "name": "日替りラーメン（とんこつパーコー）",
-            "price": 400,
-            "cat": "麺",
-            "main": true,
-            "slot": "lunch"
-          },
-          {
-            "name": "ラーメン（醤油）",
-            "price": 350,
-            "cat": "麺",
-            "main": true,
-            "slot": "lunch"
-          },
-          {
-            "name": "チャーシュー麺（醤油）",
-            "price": 400,
-            "cat": "麺",
-            "main": true,
-            "slot": "lunch"
-          },
-          {
-            "name": "今週のパスタ（テリチキマヨパスタ）",
-            "price": 300,
-            "cat": "パスタ",
-            "main": true,
-            "slot": "lunch",
-            "corner": "軽食コーナー"
-          },
-          {
-            "name": "今日のパスタ（ツナトマトソース）",
-            "price": 300,
-            "cat": "パスタ",
-            "main": true,
-            "slot": "lunch",
-            "corner": "軽食コーナー"
-          },
-          {
-            "name": "夕定食 生姜焼き丼",
-            "price": 300,
-            "cat": "夕定食",
-            "main": true,
-            "slot": "dinner"
-          }
-        ],
-        "2026-12-03": [
-          {
-            "name": "朝定食 とり天丼＆サラダ",
-            "price": 300,
-            "cat": "朝定食",
-            "main": true,
-            "slot": "morning"
-          },
-          {
-            "name": "帯広豚丼",
+            "name": "牛肉たっぷりハヤシライス",
             "price": 400,
             "cat": "定食・丼",
             "main": true,
             "slot": "lunch"
           },
           {
-            "name": "唐揚 ピリ辛ソース",
+            "name": "とり照焼き＆コロッケ",
             "price": 350,
             "cat": "定食・丼",
             "main": true,
             "slot": "lunch"
           },
           {
-            "name": "さんまフライ おろしだれ きんぴらごぼう",
-            "price": 350,
-            "cat": "定食・丼",
-            "main": true,
-            "slot": "lunch"
-          },
-          {
-            "name": "豚の塩焼肉丼",
-            "price": 300,
-            "cat": "定食・丼",
-            "main": true,
-            "slot": "lunch"
-          },
-          {
-            "name": "日替りサラダ（えびとポテトサラダ）",
+            "name": "日替りサラダ（とりムネとパプリカ）",
             "price": 150,
             "cat": "サラダ",
             "main": false,
@@ -340,7 +224,7 @@
             "slot": "lunch"
           },
           {
-            "name": "日替りラーメン（豚キムチ・醤油）",
+            "name": "日替りラーメン（パーコー麺（醤油））",
             "price": 400,
             "cat": "麺",
             "main": true,
@@ -369,7 +253,7 @@
             "corner": "軽食コーナー"
           },
           {
-            "name": "今日のパスタ（明太クリーム）",
+            "name": "今日のパスタ（直方（ノオガタ）焼きパスタ）",
             "price": 300,
             "cat": "パスタ",
             "main": true,
@@ -377,30 +261,30 @@
             "corner": "軽食コーナー"
           },
           {
-            "name": "夕定食 ソースヒレカツ丼",
+            "name": "夕定食 スタミナ丼",
             "price": 300,
             "cat": "夕定食",
             "main": true,
             "slot": "dinner"
           }
         ],
-        "2026-12-04": [
+        "2026-12-10": [
           {
-            "name": "朝定食 とり照焼き＆コロッケ",
+            "name": "朝定食 豚の照焼き丼 サラダ",
             "price": 300,
             "cat": "朝定食",
             "main": true,
             "slot": "morning"
           },
           {
-            "name": "とりの山賊焼き",
+            "name": "根室エスカロップ",
             "price": 400,
             "cat": "定食・丼",
             "main": true,
             "slot": "lunch"
           },
           {
-            "name": "唐揚ライス",
+            "name": "唐揚おろし丼",
             "price": 350,
             "cat": "定食・丼",
             "main": true,
@@ -414,14 +298,95 @@
             "slot": "lunch"
           },
           {
-            "name": "チーズ入りメンチカツ",
+            "name": "日替りサラダ（ローストビーフ）",
+            "price": 150,
+            "cat": "サラダ",
+            "main": false,
+            "slot": "lunch"
+          },
+          {
+            "name": "グルメカレー（マヨたまカツ）",
+            "price": 350,
+            "cat": "カレー",
+            "main": true,
+            "slot": "lunch"
+          },
+          {
+            "name": "日替りラーメン（坦々麺）",
+            "price": 400,
+            "cat": "麺",
+            "main": true,
+            "slot": "lunch"
+          },
+          {
+            "name": "ラーメン（とんこつ）",
+            "price": 350,
+            "cat": "麺",
+            "main": true,
+            "slot": "lunch"
+          },
+          {
+            "name": "チャーシュー麺（とんこつ）",
+            "price": 400,
+            "cat": "麺",
+            "main": true,
+            "slot": "lunch"
+          },
+          {
+            "name": "今週のパスタ（チキントマト）",
             "price": 300,
+            "cat": "パスタ",
+            "main": true,
+            "slot": "lunch",
+            "corner": "軽食コーナー"
+          },
+          {
+            "name": "今日のパスタ（あんかけパスタ）",
+            "price": 300,
+            "cat": "パスタ",
+            "main": true,
+            "slot": "lunch",
+            "corner": "軽食コーナー"
+          },
+          {
+            "name": "夕定食 豚キムチ丼",
+            "price": 300,
+            "cat": "夕定食",
+            "main": true,
+            "slot": "dinner"
+          }
+        ],
+        "2026-12-11": [
+          {
+            "name": "朝定食 ソースチキンカツ丼 サラダ",
+            "price": 300,
+            "cat": "朝定食",
+            "main": true,
+            "slot": "morning"
+          },
+          {
+            "name": "皿うどん",
+            "price": 400,
             "cat": "定食・丼",
             "main": true,
             "slot": "lunch"
           },
           {
-            "name": "日替りサラダ（とりムネとパプリカ）",
+            "name": "唐揚 甘酢ソース",
+            "price": 350,
+            "cat": "定食・丼",
+            "main": true,
+            "slot": "lunch"
+          },
+          {
+            "name": "チキンカツ 粒マスタードソース",
+            "price": 350,
+            "cat": "定食・丼",
+            "main": true,
+            "slot": "lunch"
+          },
+          {
+            "name": "日替りサラダ（ねぎチャーシュー）",
             "price": 150,
             "cat": "サラダ",
             "main": false,
@@ -435,7 +400,7 @@
             "slot": "lunch"
           },
           {
-            "name": "日替りラーメン（塩とりそば）",
+            "name": "日替りラーメン（塩バター）",
             "price": 400,
             "cat": "麺",
             "main": true,
@@ -464,7 +429,7 @@
             "corner": "軽食コーナー"
           },
           {
-            "name": "今日のパスタ（ぺぺたま）",
+            "name": "今日のパスタ（つけナポリタン）",
             "price": 300,
             "cat": "パスタ",
             "main": true,
@@ -472,7 +437,7 @@
             "corner": "軽食コーナー"
           },
           {
-            "name": "夕定食 和風ハンバーグ",
+            "name": "夕定食 ビビンバ丼",
             "price": 300,
             "cat": "夕定食",
             "main": true,
@@ -484,7 +449,7 @@
       "closedSlots": {},
       "notes": {},
       "toppings": {},
-      "sourceHash": "8f02cefb4011864a0c6e9570138c497d14edd4dc7b25d768d06c2b224115242a"
+      "sourceHash": "4b291998bf38c99e039cfc3fbdf1f27912e9a487b00b3fbc6f3335873c648ed4"
     },
     "shinnara1f": {
       "weekStart": "2026-12-07",

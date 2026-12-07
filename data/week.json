@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06",
+  "updatedAt": "2026-12-07",
   "cafeterias": {
     "tsudanuma": {
       "weekStart": "2026-12-07",
@@ -694,7 +694,7 @@
           "2026-12-11": "メンチカツ"
         }
       },
-      "sourceHash": "c6f0d6dd5d593e908f517bb695749a2eb0824cb1926e72fba39a245a90a7d634"
+      "sourceHash": "015c6909868b0ad1a1a2cc31fd8aa5b1713f6222d22a428c7fddb76cbe26e320"
     },
     "shinnara2f": {
       "weekStart": "2026-12-07",

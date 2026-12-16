@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12",
+  "updatedAt": "2026-12-16",
   "cafeterias": {
     "tsudanuma": {
       "weekStart": "2026-12-14",
@@ -389,7 +389,7 @@
             "slot": "lunch"
           },
           {
-            "name": "千葉県 青じそと落花生のジェノベーゼ風",
+            "name": "静岡県 青じそとしらすの和風パスタ",
             "price": 300,
             "cat": "パスタ",
             "main": true,
@@ -409,7 +409,7 @@
       "closedSlots": {},
       "notes": {},
       "toppings": {},
-      "sourceHash": "0e8cecbaf7237f65acc03f6feb0f8b286f922ae44e36d2c052259313f649f004"
+      "sourceHash": "dd0dae5915dad7fc6a2aa0e2557f1f71482466fece3bc86573afba8ebd357979"
     },
     "shinnara1f": {
       "weekStart": "2026-12-14",
